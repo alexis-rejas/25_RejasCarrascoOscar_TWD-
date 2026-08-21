@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Interactiva - Flask & Tailwind</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/output.css') }}">
+</head>
+<body class="bg-gray-100">
+    <div class="min-h-screen flex flex-col">
+        <!-- Header -->
+        <header class="bg-blue-600 text-white p-6">
+            <h1 class="text-3xl font-bold">Página Interactiva</h1>
+            <p class="text-blue-100">Flask + Tailwind CSS + JavaScript</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="flex-1 p-8">
+            <div class="max-w-2xl mx-auto space-y-8">
+                
+                <!-- Acción 1: Mostrar Mensaje -->
+                <div class="bg-white rounded-lg shadow p-6">
+                    <h2 class="text-xl font-bold text-gray-800 mb-4">1. Mostrar Mensaje</h2>
+                    <button id="btnMensaje" class="bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded">
+                        Mostrar Mensaje
+                    </button>
+                    <div id="mensaje" class="hidden mt-4 p-4 bg-green-100 border border-green-400 rounded">
+                        <p class="text-green-800">¡Hola! Este es el mensaje interactivo 🎉</p>
+                    </div>
+                </div>
+
+                <!-- Acción 2: Cambiar Contenido -->
+                <div class="bg-white rounded-lg shadow p-6">
+                    <h2 class="text-xl font-bold text-gray-800 mb-4">2. Cambiar Contenido</h2>
+                    <button id="btnContenido" class="bg-yellow-500 hover:bg-yellow-600 text-white font-bold py-2 px-4 rounded">
+                        Cambiar Contenido
+                    </button>
+                    <div id="contenido" class="mt-4 p-4 bg-yellow-100 border border-yellow-400 rounded">
+                        <p class="text-yellow-800">Contenido inicial</p>
+                    </div>
+                </div>
+
+                <!-- Acción 3: Modificar Estilo -->
+                <div class="bg-white rounded-lg shadow p-6">
+                    <h2 class="text-xl font-bold text-gray-800 mb-4">3. Modificar Estilo</h2>
+                    <button id="btnEstilo" class="bg-purple-500 hover:bg-purple-600 text-white font-bold py-2 px-4 rounded">
+                        Cambiar Estilo
+                    </button>
+                    <div id="caja" class="mt-4 p-6 bg-blue-200 text-blue-900 rounded transition-all duration-300">
+                        <p>Esta caja cambia de estilo</p>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-gray-800 text-gray-300 p-4 text-center">
+            <p>&copy; 2024 Página Interactiva - Flask & Tailwind CSS</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
